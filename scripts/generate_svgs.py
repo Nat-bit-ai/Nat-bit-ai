@@ -18,6 +18,8 @@ import sys
 import datetime
 import requests
 
+import utils.transport
+import utils.session
 USERNAME = os.environ["GH_USERNAME"]
 TOKEN = os.environ["GH_TOKEN"]
 
